@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-devanagari: "Noto Sans Devanagari", system-ui, sans-serif;
+
+  --color-saffron-50: #fff7f0;
+  --color-saffron-100: #ffebd8;
+  --color-saffron-200: #ffd3ad;
+  --color-saffron-500: #ea580c;
+  --color-saffron-600: #c2410c;
+  --color-saffron-700: #9a3412;
+  --color-saffron-800: #7c2d12;
+
+  --color-canvas: #ffffff;
+  --color-surface: #faf7f4;
+  --color-line: #ece4dc;
+  --color-ink: #1f1712;
+  --color-ink-muted: #5c4d42;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-devanagari {
+    font-family: var(--font-devanagari);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Puna International School — Shree Swaminarayan Gurukul, Zundal",
+  "description": "Official website for Puna International School, Shree Swaminarayan Gurukul, Chandkheda - Zundal Rd, Ahmedabad, Gujarat 382421. CBSE admissions, board results, academics, and campus life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
